@@ -7,14 +7,12 @@ Keyboard Maintainer: [alko](https://github.com/alko-kbd/cornedeon_2m) [alko-kbd@
 
 Web Site: [cornedeon.ru](https://cornedeon.ru)
 
-Hardware Supported: Corne 3 PCB, Handwired
+Hardware Supported: RP2040 Zero, Handwired
 
-![Cornedeon](img/cornedeon2m.jpg)
+![Cornedeon 2m](img/cornedeon_2m.jpg)
 
 Revision 2m:
-
-Optimized pins
-
-Removed legacy
+* Optimized pins
+* Removed legacy
 
 qmk compile -kb alko/cornedeon_2m -km vial
