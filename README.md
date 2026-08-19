@@ -1,4 +1,5 @@
 # Cornedeon v2m Keyboard
+
 ## Based on Corne Keyboard [CRKBD](https://github.com/foostan/crkbd)
 
 Improved Corne 3 keyboard with full 4x6 matrix.
@@ -9,9 +10,10 @@ Web Site: [cornedeon.ru](https://cornedeon.ru)
 
 Hardware Supported: RP2040 Zero, Handwired
 
-![Cornedeon 2m](img/cornedeon_2m.jpg)
+![Cornedeon](img/cornedeon_choc.jpg)
 
 Revision 2m:
+
 * Optimized pins
 * Removed legacy
 
